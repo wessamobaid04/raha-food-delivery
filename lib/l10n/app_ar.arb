@@ -1,0 +1,357 @@
+{
+  "@@locale": "ar",
+  "appName": "راحه",
+  "@appName": {
+    "description": "App display name."
+  },
+  "appTagline": "الشام سهرانة، وانت مرتاح.",
+  "@appTagline": {
+    "description": "Short line under the app name on the splash screen."
+  },
+  "commonCancel": "إلغاء",
+  "commonClose": "إغلاق",
+  "commonOk": "حسنًا",
+  "commonRetry": "إعادة المحاولة",
+  "commonBack": "رجوع",
+  "commonSeeAll": "عرض الكل",
+  "loginTitle": "مرحبًا بعودتك",
+  "loginSubtitle": "سجّل الدخول برقم موبايلك أو بريدك الإلكتروني.",
+  "loginButton": "تسجيل الدخول",
+  "loginNoAccount": "ليس لديك حساب؟",
+  "loginCreateAccount": "إنشاء حساب",
+  "loginContinueAsGuest": "المتابعة كضيف",
+  "loginFailedTitle": "تعذّر تسجيل الدخول",
+  "signupTitle": "إنشاء حساب",
+  "signupSubtitle": "أنشئ حسابك خلال أقل من دقيقة.",
+  "signupButton": "إنشاء الحساب",
+  "signupHaveAccount": "لديك حساب بالفعل؟",
+  "signupFailedTitle": "تعذّر إنشاء الحساب",
+  "signupPersonalSection": "المعلومات الشخصية",
+  "signupSecuritySection": "الأمان",
+  "signupPasswordFooter": "استخدم 6 أحرف على الأقل.",
+  "fieldName": "الاسم الكامل",
+  "fieldEmail": "البريد الإلكتروني",
+  "fieldPhone": "رقم الموبايل",
+  "fieldPassword": "كلمة المرور",
+  "fieldConfirmPassword": "تأكيد كلمة المرور",
+  "showPassword": "إظهار كلمة المرور",
+  "hidePassword": "إخفاء كلمة المرور",
+  "validationNameRequired": "أدخل اسمك الكامل",
+  "validationEmailRequired": "أدخل البريد الإلكتروني",
+  "validationEmailInvalid": "أدخل بريدًا إلكترونيًا صحيحًا",
+  "validationPhoneInvalid": "أدخل رقم موبايل صحيحًا",
+  "validationPasswordRequired": "أدخل كلمة المرور",
+  "validationPasswordShort": "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل",
+  "validationPasswordMismatch": "كلمتا المرور غير متطابقتين",
+  "errorNetwork": "تعذّر الاتصال بالخادم. تحقّق من اتصالك بالإنترنت ثم حاول مجددًا.",
+  "errorTimeout": "استغرق الخادم وقتًا طويلًا للرد. حاول مرة أخرى.",
+  "errorUnexpected": "حدث خطأ غير متوقع. حاول مرة أخرى.",
+  "errorInvalidCredentials": "رقم الموبايل أو البريد أو كلمة المرور غير صحيحة.",
+  "tabHome": "الرئيسية",
+  "tabStores": "المتاجر",
+  "tabOrders": "الطلبات",
+  "tabAccount": "حسابي",
+  "homeTitle": "اكتشف",
+  "homeGreeting": "أهلًا {name}، ماذا تشتهي اليوم؟",
+  "@homeGreeting": {
+    "description": "Greeting under the Home large title.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeGreetingGuest": "ماذا تشتهي اليوم؟",
+  "homeOffers": "مختارات اليوم",
+  "homeCategories": "الأقسام",
+  "homePopular": "الأكثر طلبًا",
+  "homeAllStores": "جميع المتاجر",
+  "openAccount": "فتح الحساب",
+  "searchPlaceholder": "ابحث عن مطعم أو طبق",
+  "storesTitle": "المتاجر",
+  "categoryAll": "الكل",
+  "categoryRestaurants": "مطاعم",
+  "categoryCafes": "مقاهي",
+  "categorySweets": "حلويات",
+  "categoryHealthy": "صحي",
+  "storesNoResultsTitle": "لا توجد نتائج",
+  "storesNoResultsMessage": "لم نعثر على ما يطابق «{query}». جرّب كلمة أخرى.",
+  "@storesNoResultsMessage": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "storesMatchedDish": "يقدّم: {dish}",
+  "@storesMatchedDish": {
+    "description": "Hint under a store row when the search matched one of its dishes.",
+    "placeholders": {
+      "dish": {
+        "type": "String"
+      }
+    }
+  },
+  "deliveryTime": "{min}–{max} دقيقة",
+  "@deliveryTime": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "deliveryFee": "توصيل {fee}",
+  "@deliveryFee": {
+    "placeholders": {
+      "fee": {
+        "type": "String"
+      }
+    }
+  },
+  "freeDelivery": "توصيل مجاني",
+  "ratingCount": "{count, plural, zero{لا تقييمات} one{تقييم واحد} two{تقييمان} few{{count} تقييمات} many{{count} تقييمًا} other{{count} تقييم}}",
+  "@ratingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "minimumOrder": "الحد الأدنى {amount}",
+  "@minimumOrder": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "addToCart": "إضافة {item} إلى السلة",
+  "@addToCart": {
+    "description": "Accessibility label for the add button on a menu item.",
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "increaseQuantity": "زيادة الكمية",
+  "decreaseQuantity": "إنقاص الكمية",
+  "quantityValue": "الكمية {count}",
+  "@quantityValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "newCartTitle": "بدء سلة جديدة؟",
+  "newCartMessage": "سلتك تحتوي على أصناف من «{currentStore}». هل تريد إفراغها والطلب من «{newStore}»؟",
+  "@newCartMessage": {
+    "placeholders": {
+      "currentStore": {
+        "type": "String"
+      },
+      "newStore": {
+        "type": "String"
+      }
+    }
+  },
+  "newCartConfirm": "سلة جديدة",
+  "viewCart": "عرض السلة",
+  "cartTitle": "السلة",
+  "cartItemsCount": "{count, plural, zero{لا أصناف} one{صنف واحد} two{صنفان} few{{count} أصناف} many{{count} صنفًا} other{{count} صنف}}",
+  "@cartItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "cartEmptyTitle": "سلتك فارغة",
+  "cartEmptyMessage": "أضف بعض الأصناف من القائمة لتبدأ طلبك.",
+  "cartSubtotal": "المجموع الفرعي",
+  "cartDeliveryFee": "رسوم التوصيل",
+  "cartTotal": "الإجمالي",
+  "cartPayment": "طريقة الدفع",
+  "cartCashOnDelivery": "نقدًا عند الاستلام",
+  "cartPlaceOrder": "تأكيد الطلب · {total}",
+  "@cartPlaceOrder": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "cartBelowMinimum": "أضف بقيمة {amount} للوصول إلى الحد الأدنى للطلب.",
+  "@cartBelowMinimum": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "orderPlacedTitle": "تم استلام طلبك",
+  "orderPlacedMessage": "يقوم «{store}» بتحضير طلبك الآن. يمكنك متابعته من تبويب الطلبات.",
+  "@orderPlacedMessage": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "orderPlacedTrack": "متابعة الطلب",
+  "ordersTitle": "طلباتي",
+  "ordersEmptyTitle": "لا توجد طلبات بعد",
+  "ordersEmptyMessage": "تصفّح المتاجر واطلب وجبتك الأولى، وستظهر طلباتك هنا.",
+  "ordersBrowseStores": "تصفّح المتاجر",
+  "ordersActive": "الطلبات الحالية",
+  "ordersPast": "الطلبات السابقة",
+  "orderStatusPreparing": "قيد التحضير",
+  "orderStatusOnTheWay": "في الطريق",
+  "orderStatusDelivered": "تم التوصيل",
+  "orderToday": "اليوم، {time}",
+  "@orderToday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "orderYesterday": "أمس، {time}",
+  "@orderYesterday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "orderDate": "{date}، {time}",
+  "@orderDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "orderLineSummary": "{name} ×{count}",
+  "@orderLineSummary": {
+    "description": "One line of an order summary, e.g. 'Shawarma ×2'.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "listSeparator": "، ",
+  "@listSeparator": {
+    "description": "Separator used when joining a list of items."
+  },
+  "price": "{amount} ل.س",
+  "@price": {
+    "description": "A price in Syrian pounds. The amount is already formatted.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "accountTitle": "حسابي",
+  "accountGuestName": "ضيف",
+  "accountGuestMessage": "سجّل الدخول لحفظ بياناتك ومتابعة طلباتك من أي جهاز.",
+  "accountRewards": "المكافآت",
+  "accountPoints": "{count, plural, zero{0 نقطة} one{نقطة واحدة} two{نقطتان} few{{count} نقاط} many{{count} نقطة} other{{count} نقطة}}",
+  "@accountPoints": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "accountWallet": "محفظة راحه",
+  "accountYourOrders": "طلباتي",
+  "accountHelp": "المساعدة",
+  "accountAbout": "عن التطبيق",
+  "accountSignOut": "تسجيل الخروج",
+  "accountSignOutConfirm": "هل تريد تسجيل الخروج من حسابك؟",
+  "accountSignIn": "تسجيل الدخول",
+  "aboutMessage": "الإصدار {version}\nتطبيق لطلب الطعام والقهوة من أفضل المطاعم والمقاهي في سوريا.",
+  "@aboutMessage": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "helpTitle": "المساعدة",
+  "helpTrackQuestion": "كيف أتابع طلبي؟",
+  "helpTrackAnswer": "افتح تبويب «الطلبات» لمشاهدة حالة كل طلب، من التحضير حتى التوصيل.",
+  "helpPaymentQuestion": "ما طرق الدفع المتاحة؟",
+  "helpPaymentAnswer": "يمكنك حاليًا الدفع نقدًا عند استلام الطلب.",
+  "helpCartQuestion": "هل يمكنني الطلب من أكثر من متجر؟",
+  "helpCartAnswer": "تحتوي السلة على أصناف من متجر واحد في كل مرة، ويمكنك بدء سلة جديدة في أي وقت.",
+  "homeMorningLine1": "صباح الخير،",
+  "homeMorningLine2": "شو الفطور اليوم؟",
+  "homeDayLine1": "وقت الغدا،",
+  "homeDayLine2": "وانت مرتاح.",
+  "homeNightLine1": "الشام سهرانة،",
+  "homeNightLine2": "وانت مرتاح.",
+  "deliverTo": "التوصيل إلى",
+  "defaultArea": "ساحة الأمويين",
+  "trackingPreparing": "عم نحضّر طلبك",
+  "trackingOnTheWay": "طلبك عالطريق",
+  "trackingRemaining": "باقي حوالي {minutes} دقيقة · {store}",
+  "@trackingRemaining": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      },
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "trackingMinutesShort": "د",
+  "@trackingMinutesShort": {
+    "description": "Abbreviation for minutes under the number in the tracking ring."
+  },
+  "accountLanguage": "اللغة",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "orderNow": "اطلب",
+  "switchToDark": "الوضع الداكن",
+  "switchToLight": "الوضع الفاتح",
+  "loginWithPhone": "رقم الموبايل",
+  "loginWithEmail": "البريد الإلكتروني",
+  "fieldEmailOptional": "البريد الإلكتروني (اختياري)",
+  "chooseCountry": "اختر الدولة",
+  "searchCountry": "ابحث عن دولة",
+  "errorPhoneTaken": "هذا الرقم مسجّل من قبل. جرّب تسجيل الدخول.",
+  "errorEmailTaken": "هذا البريد مسجّل من قبل. جرّب تسجيل الدخول.",
+  "errorTooManyAttempts": "محاولات كثيرة. انتظر بضع دقائق ثم حاول مجددًا.",
+  "cartAddress": "عنوان التوصيل",
+  "cartAddressPlaceholder": "الحي، الشارع، البناء والطابق",
+  "cartAddressMissing": "أضف عنوان التوصيل لتأكيد الطلب.",
+  "orderCancelButton": "إلغاء الطلب",
+  "orderCancelConfirmTitle": "إلغاء الطلب؟",
+  "orderCancelConfirmMessage": "لن تتمكن من التراجع عن هذا الإجراء.",
+  "orderSaveAddressButton": "حفظ العنوان",
+  "orderCannotModifyOnTheWay": "طلبك في الطريق إليك، ولم يعد بالإمكان تعديله أو إلغاؤه.",
+  "orderCannotModifyDelivered": "تم توصيل هذا الطلب.",
+  "orderCannotModifyCancelled": "تم إلغاء هذا الطلب.",
+  "orderStatusCancelled": "ملغى",
+  "orderNoAddress": "لم يُحدَّد عنوان توصيل",
+  "orderItemsLabel": "الأصناف",
+  "orderCancelKeep": "الإبقاء على الطلب"
+}

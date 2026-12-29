@@ -1,0 +1,15 @@
+{
+  "name": "raha-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Raha backend: user accounts stored in SQLite. No external dependencies.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "users": "node src/list-users.js",
+    "test": "node --test"
+  }
+}
